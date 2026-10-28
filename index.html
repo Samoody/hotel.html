@@ -1,178 +1,318 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
+    <!-- Define a codificação para acentos e caracteres especiais -->
     <meta charset="UTF-8">
+
+    <!-- Faz o site se adaptar à largura de celulares e tablets -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Pequena descrição usada por buscadores -->
+    <meta name="description" content="Página acadêmica demonstrativa sobre o Hotel Rafain Centro, em Foz do Iguaçu.">
+
     <title>Hotel Rafain Centro | Foz do Iguaçu</title>
+
+    <!-- Conecta este HTML ao arquivo separado de estilos -->
     <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-    <!-- Cabeçalho -->
+    <!-- CABEÇALHO: nome do hotel e links que levam às seções -->
     <header class="cabecalho" id="inicio">
+        <p class="subtitulo-cabecalho">FOZ DO IGUAÇU · PARANÁ</p>
         <h1>HOTEL RAFAIN CENTRO</h1>
 
-        <nav class="navegacao">
+        <nav class="navegacao" aria-label="Navegação principal">
             <a href="#inicio">Início</a>
             <a href="#acomodacoes">Acomodações</a>
+            <a href="#galeria">Fotos</a>
             <a href="#servicos">Serviços</a>
+            <a href="#localizacao">Localização</a>
+            <a href="#avaliacoes">Avaliações</a>
             <a href="#contato">Contato</a>
         </nav>
     </header>
 
     <main>
-        <!-- Apresentação do hotel -->
-        <section class="apresentacao">
+        <!-- APRESENTAÇÃO: imagem de destaque e texto introdutório -->
+        <section class="apresentacao" aria-labelledby="titulo-apresentacao">
             <div class="imagem-principal">
                 <img
-                    src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1200&q=85"
-                    alt="Piscina e área de lazer de um hotel"
+                    src="imagens/fachada-hotel.png"
+                    alt="Fachada do Hotel Rafain Centro com jardim e chafariz"
+                    fetchpriority="high"
                 >
+                <span class="legenda-imagem">Hotel Rafain Centro · Foz do Iguaçu</span>
             </div>
 
             <div class="texto-apresentacao">
-                <h2>Conforto e praticidade para a sua viagem</h2>
-
+                <p class="etiqueta">BEM-VINDO AO RAFAIN</p>
+                <h2 id="titulo-apresentacao">Conforto e praticidade para a sua viagem</h2>
                 <p>
-                    O Hotel Rafain Centro é uma opção de hospedagem em Foz do
-                    Iguaçu. Sua localização facilita o acesso ao comércio e aos
-                    atrativos turísticos da cidade.
+                    O Hotel Rafain Centro está localizado na região central de Foz do Iguaçu,
+                    no Paraná. Sua localização é uma opção prática para quem deseja conhecer
+                    o comércio, a gastronomia e os atrativos turísticos da cidade.
                 </p>
-
-                <p class="localizacao">
-                 Foz do Iguaçu — PR
-                </p>
-
+                <p class="localizacao">📍 Rua Marechal Deodoro, 984 · Foz do Iguaçu — PR</p>
                 <a class="botao" href="#acomodacoes">
-                    Conheça nossas acomodações
+                    Conheça as acomodações <span aria-hidden="true">→</span>
                 </a>
             </div>
         </section>
 
-        <!-- Serviços e comodidades -->
-        <section class="secao servicos" id="servicos">
-            <h2>O que oferecemos</h2>
+        <!-- GALERIA: imagens divulgadas em páginas de hospedagem do Rafain Centro -->
+        <section class="secao galeria" id="galeria" aria-labelledby="titulo-galeria">
+            <div class="cabecalho-secao">
+                <p class="etiqueta">CONHEÇA OS AMBIENTES</p>
+                <h2 id="titulo-galeria">Um pouco do Rafain Centro</h2>
+                <p>Veja alguns ambientes apresentados nas galerias públicas do hotel.</p>
+            </div>
 
-            <div class="cartoes">
-                <article class="cartao">
-                    <span class="icone">📶</span>
-                    <h3>Wi-Fi</h3>
-                    <p>Conexão à internet durante a hospedagem.</p>
-                </article>
+            <div class="fotos-galeria">
+                <figure class="foto-galeria">
+                    <img
+                        src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/2b/33/c7/9a/piscina-aquecida-ao-ar.jpg?h=-1&s=1&w=1400"
+                        alt="Piscina e área de lazer do Hotel Rafain Centro"
+                        loading="lazy"
+                    >
+                    <figcaption>Piscina e lazer</figcaption>
+                </figure>
 
-                <article class="cartao">
-                    <span class="icone">🏊</span>
-                    <h3>Piscina</h3>
-                    <p>Área de lazer para relaxar e aproveitar o tempo livre.</p>
-                </article>
+                <figure class="foto-galeria">
+                    <img
+                        src="https://images.trvl-media.com/lodging/1000000/530000/527000/526993/8f298bd4.jpg?h=800&impolicy=fcrop&quality=medium&w=1200"
+                        alt="Quarto divulgado na galeria de hospedagem do Hotel Rafain Centro"
+                        loading="lazy"
+                    >
+                    <figcaption>Acomodações</figcaption>
+                </figure>
 
-                <article class="cartao">
-                    <span class="icone">☕</span>
-                    <h3>Café da manhã</h3>
-                    <p>Uma opção prática para começar bem o dia.</p>
-                </article>
+                <figure class="foto-galeria">
+                    <img
+                        src="https://images.trvl-media.com/lodging/1000000/530000/527000/526993/a5a1664c.jpg?impolicy=resizecrop&ra=fill&rh=575&rw=575"
+                        alt="Ambiente de café da manhã divulgado na galeria do hotel"
+                        loading="lazy"
+                    >
+                    <figcaption>Café da manhã</figcaption>
+                </figure>
 
-                <article class="cartao">
-                    <span class="icone">🚗</span>
-                    <h3>Estacionamento</h3>
-                    <p>Mais praticidade para quem viaja de carro.</p>
-                </article>
-
-                <article class="cartao">
-                    <span class="icone">🏋️</span>
-                    <h3>Academia</h3>
-                    <p>Espaço para atividades físicas.</p>
-                </article>
-
-                <article class="cartao">
-                    <span class="icone">🍽️</span>
-                    <h3>Restaurante</h3>
-                    <p>Opções de refeições para os hóspedes.</p>
-                </article>
+                <figure class="foto-galeria">
+                    <img
+                        src="https://melhorespousadas.tur.br/uploads/pousadas-fotos/015/hotel-rafain-centro-161456.jpg"
+                        alt="Ambiente interno do Hotel Rafain Centro"
+                        loading="lazy"
+                    >
+                    <figcaption>Ambientes do hotel</figcaption>
+                </figure>
             </div>
 
             <p class="observacao">
-                Consulte diretamente o hotel para confirmar os serviços disponíveis.
+                As imagens são carregadas de galerias públicas e podem mudar ou deixar de funcionar.
+                Consulte também a
+                <a href="https://book.omnibees.com/chain/1658/gallery?lang=pt-BR&version=MyReservation"
+                   target="_blank" rel="noopener noreferrer">galeria de fotos do Rafain Centro</a>.
             </p>
         </section>
 
-        <!-- Informações de hospedagem -->
-        <section class="secao hospedagem" id="acomodacoes">
-            <h2>Planeje sua estadia</h2>
+        <!-- ACOMODAÇÕES: 
+        <section class="secao acomodacoes" id="acomodacoes" aria-labelledby="titulo-acomodacoes">
+            <div class="cabecalho-secao">
+                <p class="etiqueta">ESCOLHA SUA ESTADIA</p>
+                <h2 id="titulo-acomodacoes">Acomodações</h2>
+                <p>As opções e a disponibilidade devem ser confirmadas diretamente com o hotel.</p>
+            </div>
 
-            <div class="informacoes-hospedagem">
-                <article class="informacao">
-                    <h3>Entrada</h3>
-                    <p>Consulte o horário de check-in.</p>
+            <div class="cartoes cartoes-acomodacao">
+                <article class="cartao cartao-acomodacao">
+                    <h3>Quarto single</h3>
+                    <p>Uma opção para quem viaja sozinho. Consulte configuração, comodidades e disponibilidade.</p>
                 </article>
-
-                <article class="informacao">
-                    <h3>Saída</h3>
-                    <p>Consulte o horário de check-out.</p>
+                <article class="cartao cartao-acomodacao">
+                    <h3>Quarto duplo twin</h3>
+                    <p>Opção com duas camas individuais, conforme a categoria reservada.</p>
                 </article>
-
-                <article class="informacao">
-                    <h3>Diária</h3>
-                    <p>Consulte valores e disponibilidade.</p>
+                <article class="cartao cartao-acomodacao">
+                    <h3>Quarto casal</h3>
+                    <p>Consulte as categorias para casal e as condições oferecidas nas datas da viagem.</p>
+                </article>
+                <article class="cartao cartao-acomodacao">
+                    <h3>Suíte</h3>
+                    <p>Verifique as características da suíte e os serviços incluídos antes de reservar.</p>
                 </article>
             </div>
 
-            <a
-                class="botao"
-                href="https://www.rafaincentro.com.br/"
-                target="_blank"
-                rel="noopener noreferrer"
-            >
-                Consultar reserva
+            <div class="centralizar">
+                <a class="botao"
+                   href="https://book.omnibees.com/chain/1658/hotel/2664?lang=pt-BR"
+                   target="_blank" rel="noopener noreferrer">
+                    Ver opções de hospedagem <span aria-hidden="true">↗</span>
+                </a>
+            </div>
+        </section>
+
+        <!-- SERVIÇOS: comodidades descritas pelo site oficial -->
+        <section class="secao servicos" id="servicos" aria-labelledby="titulo-servicos">
+            <div class="cabecalho-secao">
+                <p class="etiqueta">CONFORTO EM CADA DETALHE</p>
+                <h2 id="titulo-servicos">Estrutura e comodidades</h2>
+                <p>O site oficial apresenta as seguintes opções e serviços do hotel.</p>
+            </div>
+
+            <div class="cartoes">
+                <article class="cartao">
+                    <span class="icone" aria-hidden="true">📶</span>
+                    <h3>Wi-Fi</h3>
+                    <p>Acesso à internet durante a hospedagem.</p>
+                </article>
+                <article class="cartao">
+                    <span class="icone" aria-hidden="true">🏊</span>
+                    <h3>Piscina</h3>
+                    <p>Área de lazer com piscina e decks.</p>
+                </article>
+                <article class="cartao">
+                    <span class="icone" aria-hidden="true">☕</span>
+                    <h3>Café da manhã</h3>
+                    <p>Servido no restaurante; confirme os horários com o hotel.</p>
+                </article>
+                <article class="cartao">
+                    <span class="icone" aria-hidden="true">🚗</span>
+                    <h3>Estacionamento</h3>
+                    <p>Consulte disponibilidade e eventuais cobranças.</p>
+                </article>
+                <article class="cartao">
+                    <span class="icone" aria-hidden="true">🏋️</span>
+                    <h3>Academia</h3>
+                    <p>Espaço para atividades físicas.</p>
+                </article>
+                <article class="cartao">
+                    <span class="icone" aria-hidden="true">🍽️</span>
+                    <h3>Restaurante Ritorna</h3>
+                    <p>Consulte opções de refeições e horários de funcionamento.</p>
+                </article>
+                <article class="cartao">
+                    <span class="icone" aria-hidden="true">🎮</span>
+                    <h3>Sala de jogos</h3>
+                    <p>Espaço de entretenimento para os hóspedes.</p>
+                </article>
+                <article class="cartao">
+                    <span class="icone" aria-hidden="true">🍹</span>
+                    <h3>Bar Acquavite</h3>
+                    <p>Consulte os horários e as opções disponíveis.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- INFORMAÇÕES: evita publicar horários ou preços sem confirmação -->
+        <section class="secao hospedagem" aria-labelledby="titulo-planeje">
+            <div class="cabecalho-secao">
+                <p class="etiqueta">ORGANIZE SUA VIAGEM</p>
+                <h2 id="titulo-planeje">Planeje sua estadia</h2>
+                <p>Horários, tarifas e disponibilidade variam. Confirme as condições antes de reservar.</p>
+            </div>
+
+            <div class="informacoes-hospedagem">
+                <article class="informacao">
+                    <span class="icone-informacao" aria-hidden="true">🕑</span>
+                    <h3>Check-in</h3>
+                    <p>Confira o horário de entrada no momento da reserva.</p>
+                </article>
+                <article class="informacao">
+                    <span class="icone-informacao" aria-hidden="true">🧳</span>
+                    <h3>Check-out</h3>
+                    <p>Confirme o horário de saída e as condições da hospedagem.</p>
+                </article>
+                <article class="informacao">
+                    <span class="icone-informacao" aria-hidden="true">💳</span>
+                    <h3>Diárias</h3>
+                    <p>Os valores dependem da data, categoria e disponibilidade.</p>
+                </article>
+            </div>
+
+            <a class="botao"
+               href="https://book.omnibees.com/chain/1658/hotel/2664?lang=pt-BR"
+               target="_blank" rel="noopener noreferrer">
+                Consultar reservas <span aria-hidden="true">↗</span>
             </a>
         </section>
 
-        <!-- Avaliações ilustrativas -->
-        <section class="secao avaliacoes">
-            <h2>O que nossos hóspedes dizem</h2>
+        <!-- LOCALIZAÇÃO: dados e distâncias divulgados pelo site oficial -->
+        <section class="secao localizacao-secao" id="localizacao" aria-labelledby="titulo-localizacao">
+            <div class="cabecalho-secao">
+                <p class="etiqueta">NO CORAÇÃO DA CIDADE</p>
+                <h2 id="titulo-localizacao">Localização</h2>
+                <p>O hotel fica na região central de Foz do Iguaçu, perto de comércio e opções gastronômicas.</p>
+            </div>
+
+            <div class="localizacao-conteudo">
+                <div class="localizacao-texto">
+                    <h3>Hotel Rafain Centro</h3>
+                    <p>Rua Marechal Deodoro, 984</p>
+                    <p>Centro · Foz do Iguaçu · Paraná</p>
+                    <a class="link-texto"
+                       href="https://www.google.com/maps/search/?api=1&query=Hotel+Rafain+Centro+Rua+Marechal+Deodoro+984+Foz+do+Iguacu"
+                       target="_blank" rel="noopener noreferrer">Abrir localização no Google Maps ↗</a>
+                </div>
+
+                <div class="atracoes">
+                    <h3>Atrações na região</h3>
+                    <ul>
+                        <li>Cataratas do Iguaçu e Parque das Aves — cerca de 24 km</li>
+                        <li>Itaipu Binacional — cerca de 12 km</li>
+                        <li>Paraguai — cerca de 6 km</li>
+                        <li>Argentina — cerca de 7 km</li>
+                    </ul>
+                    <p class="observacao">Distâncias aproximadas divulgadas pelo hotel; confirme a rota antes de sair.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- AVALIAÇÕES: exemplos fictícios sinalizados para a atividade acadêmica -->
+        <section class="secao avaliacoes" id="avaliacoes" aria-labelledby="titulo-avaliacoes">
+            <div class="cabecalho-secao">
+                <p class="etiqueta">OPINIÕES DE HÓSPEDES</p>
+                <h2 id="titulo-avaliacoes">Avaliações</h2>
+                <p>Os cartões abaixo demonstram como organizar depoimentos em HTML e Flexbox.</p>
+            </div>
 
             <div class="cartoes">
                 <article class="depoimento">
-                    <p class="estrelas">★★★★★</p>
-                    <p>
-                        "Excelente atendimento e uma localização prática para
-                        conhecer a cidade."
-                    </p>
-                    <h3>Mariana Silva</h3>
+                    <p class="estrelas" aria-label="Exemplo visual de cinco estrelas">★★★★★</p>
+                    <p>“Exemplo de comentário sobre atendimento e localização.”</p>
+                    <h3>Depoimento demonstrativo 1</h3>
                 </article>
-
                 <article class="depoimento">
-                    <p class="estrelas">★★★★★</p>
-                    <p>
-                        "Uma boa opção para quem busca conforto durante a viagem."
-                    </p>
-                    <h3>Carlos Oliveira</h3>
+                    <p class="estrelas" aria-label="Exemplo visual de cinco estrelas">★★★★★</p>
+                    <p>“Exemplo de comentário sobre a experiência de hospedagem.”</p>
+                    <h3>Depoimento demonstrativo 2</h3>
                 </article>
-
                 <article class="depoimento">
-                    <p class="estrelas">★★★★☆</p>
-                    <p>
-                        "Ambiente agradável e praticidade para passear por Foz do Iguaçu."
-                    </p>
-                    <h3>Fernanda Costa</h3>
+                    <p class="estrelas" aria-label="Exemplo visual de quatro estrelas">★★★★☆</p>
+                    <p>“Exemplo de comentário sobre os ambientes do hotel.”</p>
+                    <h3>Depoimento demonstrativo 3</h3>
                 </article>
             </div>
 
             <p class="observacao">
-                Depoimentos ilustrativos criados para este projeto acadêmico.
+                Importante: os comentários acima são fictícios e não devem ser apresentados como avaliações reais.
+                Para opiniões autênticas, consulte
+                <a href="https://www.expedia.com.br/Foz-Do-Iguacu-Hoteis-Hotel-Rafain-Centro.h526993.Hotel-Reservas"
+                   target="_blank" rel="noopener noreferrer">as avaliações publicadas na Expedia</a>.
             </p>
         </section>
     </main>
 
-    <!-- Rodapé -->
+    <!-- RODAPÉ: contato e links úteis -->
     <footer class="rodape" id="contato">
         <h2>HOTEL RAFAIN CENTRO</h2>
-        <p>Rua Marechal Deodoro, 984 — Centro</p>
-        <p>Foz do Iguaçu — Paraná</p>
-        <p>Contato: consulte os canais oficiais do hotel.</p>
-        <p class="direitos">
-            © 2026 Hotel Rafain Centro — Todos os direitos reservados.
-        </p>
+        <p>Rua Marechal Deodoro, 984 · Foz do Iguaçu — PR</p>
+        <p>Para informações atualizadas, fale diretamente com o hotel.</p>
+        <div class="links-rodape">
+            <a href="https://rafaincentro.com.br/" target="_blank" rel="noopener noreferrer">Site oficial</a>
+            <a href="https://book.omnibees.com/chain/1658/gallery?lang=pt-BR&version=MyReservation"
+               target="_blank" rel="noopener noreferrer">Galeria de fotos</a>
+            <a href="https://www.google.com/maps/search/?api=1&query=Hotel+Rafain+Centro+Foz+do+Iguacu"
+               target="_blank" rel="noopener noreferrer">Como chegar</a>
+        </div>
+        <p class="direitos">© 2026 · Projeto demonstrativo para atividade acadêmica.</p>
     </footer>
 </body>
 </html>
